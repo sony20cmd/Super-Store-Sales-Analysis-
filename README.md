@@ -1,15 +1,9 @@
 # Super-Store-Sales-Analysis-
-<img width="1057" height="625" alt="Screenshot 2026-02-08 225128" src="https://github.com/user-attachments/assets/dc691b41-6ae3-43b7-a5c3-da824adb2d2c" />
+<img width="1178" height="667" alt="Screenshot 2026-02-08 230531" src="https://github.com/user-attachments/assets/13150939-82fb-4c93-87c7-d35490a476be" />
+
 ### Overview
 The Sales Performance Dashboard provides a comprehensive view of the business using key KPIs and visual analytics.  
 It helps stakeholders quickly understand **how the business is performing across customers, products, regions, and time**.
-
-
-### Key KPIs
-- **Total Sales** – Overall revenue generated
-- **Total Quantity Sold** – Number of products sold
-- **Total Profit** – Net business profit
-- **Average Delivery Time** – Order fulfillment efficiency
 
 ### Dashboard Insights
 
@@ -17,8 +11,8 @@ It helps stakeholders quickly understand **how the business is performing across
 Displays sales contribution from:
 - Consumer
 - Corporate
-- Home Office  
-
+- Home Office
+  
  **Consumer segment contributes the highest sales**, indicating strong individual customer demand.
 
 #### Sales by Category & Sub-Category
@@ -47,7 +41,8 @@ Compares monthly sales and profit across different years.
  Highlights **positive Year-over-Year growth trends**.
 
 ##  Dashboard 2: Sales Forecasting Dashboard
-<img width="1056" height="625" alt="Screenshot 2026-02-08 225240" src="https://github.com/user-attachments/assets/a5a6378a-8bc7-48b2-b192-bc4c0f34c61d" /
+<img width="1155" height="650" alt="Screenshot 2026-02-08 230612" src="https://github.com/user-attachments/assets/30c7c761-c3f6-453b-8762-9684fcd59e8e" />
+
 ### Overview
 The Forecasting Dashboard predicts future sales trends using historical sales data.  
 It supports **short-term planning and demand forecasting**.
