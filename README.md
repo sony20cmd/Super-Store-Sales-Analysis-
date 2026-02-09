@@ -45,7 +45,6 @@ It supports **short-term planning and demand forecasting**.
 - Predicts short-term sales behavior
 - Helps in inventory and demand planning
 - Enables proactive business decision-making
-- 
 ##  Sales Funnel Analysis
 ### Funnel Stages
 1. Orders Placed  
@@ -60,13 +59,10 @@ The funnel helps track **order conversion efficiency** and identify drop-offs in
 - Drill-down and cross-filtering for deeper analysis
 - Sales funnel for order flow analysis
 - Forecasting for future sales trends
-- 
 ### Future Enhancements
 - Customer-level profitability analysis
 - Real-time data integration
 - Advanced forecasting models
-- Automated data refresh using cloud services
-  
 ##  Tools & Technologies
 **Power BI** – Data modeling, visualization, and forecastin
 **Microsoft Excel** – Data cleaning and preparation
